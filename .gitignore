@@ -1,0 +1,11 @@
+node_modules/
+dist/
+coverage/
+.env
+.env.*
+!.env.example
+*.tsbuildinfo
+*.log
+.vscode/
+02 - Desenvolvimento/merkatu-app/vite.config.js
+02 - Desenvolvimento/merkatu-app/vite.config.d.ts
